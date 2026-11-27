@@ -247,7 +247,7 @@ button { font: inherit; }
 }
 .hero__media {
   position: absolute; inset: 0 0 0 auto; z-index: -1; width: 54%;
-  clip-path: polygon(22% 0, 100% 0, 100% 100%, 0 100%);
+  clip-path: polygon(40% 0, 100% 0, 100% 100%, 18% 100%);
 }
 .hero__media img {
   width: 100%; height: 100%; object-fit: cover; object-position: 55% 50%;
